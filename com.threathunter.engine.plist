@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.threathunter.engine</string>
+
+    <!--
+      IMPORTANT: update these three paths for your machine before installing:
+        1. The python3 path -- find yours with `which python3` (run this INSIDE
+           your activated venv so it points at the venv's python, not system python)
+        2. The full path to engine.py
+        3. The interface name (replace <IFACE> with e.g. bridge100)
+    -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/YOUR_USERNAME/threat-hunter/venv/bin/python3</string>
+        <string>/Users/YOUR_USERNAME/threat-hunter/engine.py</string>
+        <string>&lt;IFACE&gt;</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/YOUR_USERNAME/threat-hunter</string>
+
+    <!-- Start automatically when the Mac boots -->
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- Restart automatically if the process ever dies (crash, kill, etc) -->
+    <key>KeepAlive</key>
+    <true/>
+
+    <!-- launchd's own stdout/stderr capture -- separate from our app-level
+         logging in /var/log/threat-hunter/engine.log, useful for debugging
+         startup failures (e.g. bad paths) that happen before our logger loads -->
+    <key>StandardOutPath</key>
+    <string>/var/log/threat-hunter/launchd.out.log</string>
+    <key>StandardErrorPath</key>
+    <string>/var/log/threat-hunter/launchd.err.log</string>
+</dict>
+</plist>
