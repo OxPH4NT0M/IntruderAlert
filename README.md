@@ -1,6 +1,6 @@
-# Live Threat-Hunting & Automated Mitigation Engine
+# IntruderAlert: Live Threat-Hunting & Automated Mitigation Engine
 
-![CI](https://github.com/YOUR_USERNAME/threat-hunter/actions/workflows/ci.yml/badge.svg)
+[![CI](https://github.com/OxPH4NT0M/IntruderAlert/actions/workflows/ci.yml/badge.svg)](https://github.com/OxPH4NT0M/IntruderAlert/actions/workflows/ci.yml)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)
 
@@ -106,7 +106,7 @@ host-only virtual network via UTM, targeting the host macOS machine
 ## Project structure
 
 ```
-threat-hunter/
+IntruderAlert/
 ├── engine.py                       # entry point: wires sniffer -> detector -> responder
 ├── sniffer.py                      # raw packet capture and normalization (Scapy)
 ├── detector.py                     # heuristic detection engine

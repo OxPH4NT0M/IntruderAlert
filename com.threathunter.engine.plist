@@ -14,13 +14,13 @@
     -->
     <key>ProgramArguments</key>
     <array>
-        <string>/Users/YOUR_USERNAME/threat-hunter/venv/bin/python3</string>
-        <string>/Users/YOUR_USERNAME/threat-hunter/engine.py</string>
+        <string>/Users/YOUR_USERNAME/IntruderAlert/venv/bin/python3</string>
+        <string>/Users/YOUR_USERNAME/IntruderAlert/engine.py</string>
         <string>&lt;IFACE&gt;</string>
     </array>
 
     <key>WorkingDirectory</key>
-    <string>/Users/YOUR_USERNAME/threat-hunter</string>
+    <string>/Users/YOUR_USERNAME/IntruderAlert</string>
 
     <!-- Start automatically when the Mac boots -->
     <key>RunAtLoad</key>
